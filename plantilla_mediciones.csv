@@ -1,0 +1,1 @@
+project,campaign,station_code,station_name,zone,period,date,start_time,end_time,duration_min,utm_east,utm_north,utm_zone,hemisphere,datum,laeq_dba,lmax_dba,lmin_dba,l10_dba,l50_dba,l90_dba,background_dba,temperature_c,humidity_pct,wind_m_s,wind_direction,precipitation,cloudiness,observations
